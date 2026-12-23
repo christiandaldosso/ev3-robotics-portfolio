@@ -2,51 +2,57 @@
 
 **FIRST LEGO League Robot Game | Team 4047: EnergizerZ**
 
-This portfolio documents the team's LEGO EV3 robot design, engineering decisions, mission planning, and programming approach. It brings together the robot design documents, engineering journal, and advanced-code notes in one place.
+This portfolio brings together the team's LEGO MINDSTORMS EV3 robot design, engineering process, mission strategy, and programming documentation. It shows how the robot was developed, tested, and refined throughout the project.
 
-> **Project scope:** These files document team work and the approaches described in the supplied records. The original EV3 project/program files were not included, so this repository does not claim to provide a complete downloadable robot program.
+> **Scope and accuracy:** The repository contains project reports and programming documentation, not the original downloadable EV3 program files. Descriptions of team work are based on the supplied records.
 
 ## Project overview
 
-The team developed and revised an EV3 robot for the FLL robot game through repeated design, testing, and refinement. The records describe five major design versions, a compact base, interchangeable attachments, colour-sensor placement, and a strategy for dividing the game mat into zones.
+The team developed an EV3 robot for the FIRST LEGO League Robot Game through repeated design, testing, and refinement. The records document five major design versions, a compact robot base, interchangeable attachments, colour-sensor placement, and a strategy for dividing the game mat into zones.
 
 ## Robot design and engineering
 
-The team's documentation covers:
+The design records cover:
 
 - Five stages of robot design and refinement.
-- The base structure, drive motors, and attachment connection points.
+- The robot base, drive motors, and attachment connection points.
 - Front and rear colour-sensor placement for line following.
 - Motor and sensor port mapping.
-- Dog-gear connections and interchangeable attachments.
+- Gear connections and interchangeable attachments.
 - Mission planning, zone assignments, and run strategies.
-- Testing observations and changes made to improve performance.
+- Testing observations and design changes.
 
-Read the [Robot Design and Strategy](docs/RDES-Robot-Design-and-Strategy.pdf) and [Robot Design Journal](docs/RDES-Robot-Design-Journal.pdf).
+**Project documents:**
+- [Robot Design and Strategy](docs/RDES-Robot-Design-and-Strategy.pdf)
+- [Robot Design Journal](docs/RDES-Robot-Design-Journal.pdf)
 
 ## EV3 programming
 
-The programming notes describe block-based EV3 programming techniques, including proportional line following, reusable My Blocks, comment blocks, and developing programs by zone.
+The programming document explains the team's block-based EV3 approach, including proportional line following, reusable My Blocks, comment blocks, and developing programs by zone.
 
-See [EV3 Advanced Code Documentation](programming/EV3-Advanced-Code-Documentation.pdf).
+- [EV3 Advanced Code Documentation](programming/EV3-Advanced-Code-Documentation.pdf)
 
-## Team planning and individual role
+## Team planning and my recorded role
 
-The team journal records zone assignments and mission planning. It identifies **Zone 4 as Christian's assigned zone** and describes passive attachments for the oil-platform and energy-storage missions. This is a team record of the assignment; individual contributions should be described separately from the team's overall work.
+The team journal records mission planning and zone assignments. It identifies **Zone 4 as Christian's assigned zone** and describes passive attachments for the oil-platform and energy-storage missions. This is the role documented in the team record; it should not be read as a claim that one person completed the team's entire robot or programming work.
 
-## Repository contents
+## Repository structure
 
-- `docs/` — Robot design and strategy report, plus the engineering journal.
-- `programming/` — EV3 programming documentation and line-following explanation.
+| Folder | Contents |
+|---|---|
+| [docs/](docs/) | Robot design, strategy, and engineering journal PDFs |
+| [programming/](programming/) | EV3 programming documentation |
 
-## Possible future additions
+## Further development
+
+If the project materials are expanded, useful additions would include:
 
 - Original EV3 project files, if available and cleared for sharing.
 - Screenshots of program blocks with short explanations.
 - Photos of the robot and its attachments.
 - Short mission demonstration videos.
-- A concise, accurate summary of individual contributions.
+- A concise record of individual contributions.
 
 ---
 
-*Prepared as a portfolio presentation of student FLL robotics work. Descriptions are based on the team's supplied documents.*
+*Student robotics portfolio documenting a FIRST LEGO League team project. Technical descriptions are limited to the supplied project records.*
