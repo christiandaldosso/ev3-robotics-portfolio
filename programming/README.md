@@ -1,7 +1,11 @@
 # EV3 Programming Documentation
 
-This folder contains the team's notes on EV3 block-based programming.
+This folder contains the team's documentation of its LEGO MINDSTORMS EV3 block-based programming approach.
 
-- **EV3-Advanced-Code-Documentation.pdf** — Explains the proportional line-following approach and includes a visual explanation of the code logic.
+## Document
 
-The main project README summarizes the programming topics covered in the team's documents.
+- **[EV3 Advanced Code Documentation](EV3-Advanced-Code-Documentation.pdf)** — Explains the proportional line-following approach and includes a visual explanation of the program logic.
+
+The original EV3 project file is not included, so this document explains the techniques recorded by the team rather than providing a downloadable robot program.
+
+Return to the [EV3 Robotics Portfolio](../README.md) for the full project overview.
