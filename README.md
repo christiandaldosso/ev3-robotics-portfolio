@@ -55,4 +55,4 @@ If the project materials are expanded, useful additions would include:
 
 ---
 
-*Student robotics portfolio documenting a FIRST LEGO League team project. Technical descriptions are limited to the supplied project records.*
+*Student robotics portfolio documenting a FIRST LEGO League team project.*
